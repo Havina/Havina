@@ -136,16 +136,6 @@ champion recommendations based on gameplay statistics.
 
 ---
 
-## 🤝 Connect With Me
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Havina)
-
-</div>
-
----
-
 <div align="center">
 
 **Always learning.**
