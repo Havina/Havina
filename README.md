@@ -91,8 +91,7 @@ analyzing soccer footage and estimating shot quality.
 ![YOLO](https://img.shields.io/badge/YOLO-111F68?style=flat-square)
 ![Machine Learning](https://img.shields.io/badge/Machine_Learning-FF9900?style=flat-square)
 
-**Status:** Completed
-
+![Status](https://img.shields.io/badge/Status-Completed-success?style=flat-square)
 ---
 
 ### 📋 [Issue Tracker](https://github.com/Havina/issue-tracker)
@@ -113,8 +112,7 @@ backend development and software engineering skills.
 ![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-**Status:** In Development
-
+![Status](https://img.shields.io/badge/Status-In_Development-blue?style=flat-square)
 ---
 
 ### 🎮 [League of Legends Player Analysis](https://github.com/Havina/LeagueofLegendsPlayerAnalysis)
@@ -138,26 +136,10 @@ champion recommendations based on gameplay statistics.
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 ![Riot Games API](https://img.shields.io/badge/Riot_Games_API-D32936?style=flat-square&logo=riotgames&logoColor=white)
 
-**Status:** Completed
-
+![Status](https://img.shields.io/badge/Status-Completed-success?style=flat-square)
 ---
 
 
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img width="48%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Havina&layout=compact&theme=tokyonight&hide_border=true" />
-
-</div>
-
-<div align="center">
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=Havina&theme=tokyonight&hide_border=true)](https://github.com/Havina)
-
-</div>
-
----
 
 
 ## 🤝 Connect With Me
