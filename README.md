@@ -117,7 +117,7 @@ backend development and software engineering skills.
 
 ---
 
-### 🎮 League of Legends Player Analysis
+### 🎮 [League of Legends Player Analysis](https://github.com/Havina/LeagueofLegendsPlayerAnalysis)
 
 A full-stack data analytics and machine learning application
 designed to analyze player performance and provide personalized
@@ -138,23 +138,27 @@ champion recommendations based on gameplay statistics.
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 ![Riot Games API](https://img.shields.io/badge/Riot_Games_API-D32936?style=flat-square&logo=riotgames&logoColor=white)
 
+**Status:** Completed
+
 ---
+
 
 ## 📊 GitHub Statistics
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=Havina&show_icons=true&theme=tokyonight&hide_border=true" />
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Havina&layout=compact&theme=tokyonight&hide_border=true" />
+<img width="48%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Havina&layout=compact&theme=tokyonight&hide_border=true" />
 
 </div>
 
-### Contribution Activity
+<div align="center">
 
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Havina&theme=tokyo-night&hide_border=true)](https://github.com/Havina)
+[![GitHub Streak](https://streak-stats.demolab.com?user=Havina&theme=tokyonight&hide_border=true)](https://github.com/Havina)
+
+</div>
 
 ---
+
 
 ## 🤝 Connect With Me
 
