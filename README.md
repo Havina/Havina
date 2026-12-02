@@ -3,7 +3,7 @@
 
 # Hector Avina
 
-**Computer Science Graduate | Software Developer**
+**Computer Science Graduate | Software Engineering | AI & Machine Learning**
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Software+Engineering;Artificial+Intelligence;Machine+Learning;Computer+Vision;Backend+Development)](https://git.io/typing-svg)
 
@@ -22,22 +22,87 @@ Minor:       Data Science
 University:  CSU San Bernardino
 Location:    California, USA
 
-havina@github:~$ cat interests.txt
+havina@github:~$ cat focus.txt
 
 > Software Engineering
-> Artificial Intelligence
-> Machine Learning
+> AI & Machine Learning
 > Computer Vision
 > Backend Development
 
-havina@github:~$ cat goals.txt
-
-Build meaningful software, strengthen my technical
-foundations, and explore intelligent systems that
-solve real-world problems.
-
 havina@github:~$ █
 ```
+
+---
+
+## 🚀 Featured Projects
+
+### ⚽ [Soccer Shot Analysis](https://github.com/Havina/SoccerShotPipeline)
+
+A computer vision and machine learning project focused on
+analyzing soccer footage and estimating shot quality.
+
+- Player and ball detection and tracking
+- Pitch projection and shot geometry
+- Defender proximity and spatial analysis
+- Expected goals (xG) modeling
+
+**Tech Stack**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![YOLO](https://img.shields.io/badge/YOLO-111F68?style=flat-square)
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-FF9900?style=flat-square)
+
+![Status](https://img.shields.io/badge/Status-Completed-success?style=flat-square)
+
+---
+
+### 📋 [Issue Tracker](https://github.com/Havina/issue-tracker)
+
+A backend issue management application featuring RESTful APIs,
+relational database management, schema migrations, and
+automated testing.
+
+- RESTful API development
+- Database modeling and migrations
+- Automated testing with Pytest
+- Version control and incremental development
+
+**Tech Stack**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square)
+![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+![Status](https://img.shields.io/badge/Status-In_Development-blue?style=flat-square)
+
+---
+
+### 🎮 [League of Legends Player Analysis](https://github.com/Havina/LeagueofLegendsPlayerAnalysis)
+
+A full-stack data analytics and machine learning application
+designed to analyze player performance and provide personalized
+champion recommendations based on gameplay statistics.
+
+- External API integration with the Riot Games API
+- Match history processing and feature engineering
+- Random Forest classification for champion recommendations
+- FastAPI backend for data processing and model inference
+- Interactive frontend for displaying player analytics
+
+**Tech Stack**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Riot Games API](https://img.shields.io/badge/Riot_Games_API-D32936?style=flat-square&logo=riotgames&logoColor=white)
+
+![Status](https://img.shields.io/badge/Status-Completed-success?style=flat-square)
 
 ---
 
@@ -70,77 +135,6 @@ havina@github:~$ █
 [![Tools](https://skillicons.dev/icons?i=git,github,vscode,linux,godot)](https://skillicons.dev)
 
 ---
-
-## 🚀 Featured Projects
-
-### ⚽ [Soccer Shot Analysis](https://github.com/Havina/SoccerShotPipeline)
-
-A computer vision and machine learning project focused on
-analyzing soccer footage and estimating shot quality.
-
-- Player and ball detection and tracking
-- Pitch projection and shot geometry
-- Defender proximity and spatial analysis
-- Expected goals (xG) modeling
-
-**Tech Stack**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![YOLO](https://img.shields.io/badge/YOLO-111F68?style=flat-square)
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-FF9900?style=flat-square)
-
-![Status](https://img.shields.io/badge/Status-Completed-success?style=flat-square)
----
-
-### 📋 [Issue Tracker](https://github.com/Havina/issue-tracker)
-
-An issue management application built to strengthen
-backend development and software engineering skills.
-
-- RESTful API development
-- Database modeling and migrations
-- Automated testing with Pytest
-- Version control and incremental development
-
-**Tech Stack**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square)
-![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-
-![Status](https://img.shields.io/badge/Status-In_Development-blue?style=flat-square)
----
-
-### 🎮 [League of Legends Player Analysis](https://github.com/Havina/LeagueofLegendsPlayerAnalysis)
-
-A full-stack data analytics and machine learning application
-designed to analyze player performance and provide personalized
-champion recommendations based on gameplay statistics.
-
-- External API integration with the Riot Games API
-- Match history processing and feature engineering
-- Random Forest classification for champion recommendations
-- FastAPI backend for data processing and model inference
-- Interactive frontend for displaying player analytics
-
-**Tech Stack**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![Riot Games API](https://img.shields.io/badge/Riot_Games_API-D32936?style=flat-square&logo=riotgames&logoColor=white)
-
-![Status](https://img.shields.io/badge/Status-Completed-success?style=flat-square)
----
-
-
-
 
 ## 🤝 Connect With Me
 
